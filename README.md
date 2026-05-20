@@ -8,20 +8,22 @@
 
 ## 📁 Структура
 
-- `hh-manual-tests/`
-  ├─ `README.md`
-  ├─ `checklist.md` — smoke-чеклист на ~15 минут
-  ├─ `cases/` — 25 подробных тест-кейсов
-  │&nbsp;&nbsp;├─ `01-vacancy-search.md` (5 кейсов)
-  │&nbsp;&nbsp;├─ `02-search-filters.md` (5)
-  │&nbsp;&nbsp;├─ `03-vacancy-detail.md` (4)
-  │&nbsp;&nbsp;├─ `04-auth-registration.md` (5)
-  │&nbsp;&nbsp;├─ `05-resume.md` (3)
-  │&nbsp;&nbsp;└─ `06-mobile-app.md` (3)
-  └─ `bugs/`
-  &nbsp;&nbsp;&nbsp;&nbsp;├─ `_template.md`
-  &nbsp;&nbsp;&nbsp;&nbsp;├─ `BUG-001-yoshkar-ola-geo-redirect.md`
-  &nbsp;&nbsp;&nbsp;&nbsp;└─ `BUG-002-api-blacklist-example-com.md`
+```
+hh-manual-tests/
+├─ README.md
+├─ checklist.md              — smoke-чеклист на ~15 минут
+├─ cases/                    — 25 подробных тест-кейсов
+│  ├─ 01-vacancy-search.md    (5 кейсов)
+│  ├─ 02-search-filters.md    (5)
+│  ├─ 03-vacancy-detail.md    (4)
+│  ├─ 04-auth-registration.md (5)
+│  ├─ 05-resume.md            (3)
+│  └─ 06-mobile-app.md        (3)
+└─ bugs/
+   ├─ _template.md
+   ├─ BUG-001-yoshkar-ola-geo-redirect.md
+   └─ BUG-002-api-blacklist-example-com.md
+```
 
 ---
 
@@ -100,9 +102,3 @@
 Шаги: атомарные действия.
 Ожидаемый результат: что должно произойти.
 ```
-
----
-
-## 📃 Лицензия
-
-Проект создан в рамках курса **QA.Guru** (Java Base) и предназначен для обучения.
