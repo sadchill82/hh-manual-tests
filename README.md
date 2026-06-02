@@ -1,5 +1,7 @@
 # 📋 hh.ru — Manual Test Cases
 
+<img alt="hh.ru" src="images/logo.svg" width="120">
+
 Ручные тест-кейсы, smoke-чеклист и баг-репорты для hh.ru. 25 кейсов по 6 функциональным областям, traceability к автотестам, 2 реальные находки из дипломной работы.
 
 Часть дипломного проекта **QA.Guru** (Java Base): [UI](https://github.com/sadchill82/hh-ui-tests) / [API](https://github.com/sadchill82/hh-api-tests) / [Mobile](https://github.com/sadchill82/hh-mobile-tests) / Manual.
